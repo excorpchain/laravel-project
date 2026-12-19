@@ -8,7 +8,8 @@
 </head>
 <body class="min-h-screen bg-slate-100 text-slate-800 font-sans">
     <main class="max-w-3xl mx-auto py-10 px-6">
-        <h1 class="text-3xl font-bold text-red-600">Laravel на виртуальном VPS</h1>
+        <h1 class="text-3xl font-bold text-red-600">Laravel на виртуальном VPS — версия 2</h1>
+        <p class="mt-1 inline-block rounded bg-amber-100 px-2 py-1 text-sm text-amber-800">Обновлено через Git: commit → push → git pull на сервере</p>
         <p class="mt-2 text-slate-600">Учебный проект: список задач хранится в MySQL и выводится через Eloquent.</p>
 
         <section class="mt-6 grid grid-cols-3 gap-3 text-sm">
@@ -23,7 +24,7 @@
 
         <section class="mt-6 rounded-lg bg-white p-5 shadow">
             <h2 class="text-xl font-semibold">Задачи ({{ $tasks->where('is_done', true)->count() }} из {{ $tasks->count() }} выполнено)</h2>
-            <ul class="mt-3 divide-y">
+            <ul class="mt-3 divide-y divide-slate-200">
                 @foreach ($tasks as $task)
                     <li class="flex items-center justify-between py-2">
                         <span class="{{ $task->is_done ? 'line-through text-slate-400' : '' }}">{{ $task->id }}. {{ $task->title }}</span>
